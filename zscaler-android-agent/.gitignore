@@ -1,0 +1,19 @@
+# Python
+server/.venv/
+server/__pycache__/
+server/*.pyc
+server/config.yaml          # contains real secrets
+server/.env
+
+# Android / Gradle
+android/.gradle/
+android/.idea/
+android/build/
+android/app/build/
+android/local.properties
+android/captures/
+android/*.iml
+android/app/*.iml
+
+# OS
+.DS_Store

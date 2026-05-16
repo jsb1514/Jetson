@@ -1,0 +1,37 @@
+# Copy to config.yaml and fill in.
+# DO NOT COMMIT real secrets.
+
+bind:
+  host: "0.0.0.0"
+  port: 8443
+
+# Replace this with real OIDC validation in production.
+auth:
+  bearer_tokens:
+    - "dev-token-replace-me"
+
+zia:
+  cloud: "zscaler.net"           # one of: zscaler.net, zscalerone.net, zscalertwo.net, ...
+  username: "admin@example.com"
+  password: "REPLACE"
+  api_key: "REPLACE"
+  # Domain used when minting per-user UFQDN credentials.
+  ufqdn_domain: "vpn.example.com"
+
+zcc:
+  cloud: "zscaler.net"
+  client_id: "REPLACE"
+  client_secret: "REPLACE"
+
+# Optional: hard-coded ZEN to use if you don't want the server to look one up.
+ipsec:
+  default_zen: "vpn.example.zscaler.net"
+  dns:
+    - "185.46.212.88"
+    - "185.46.212.89"
+
+policy:
+  refresh_seconds: 900
+  default_bypass_apps:
+    - "com.google.android.gms"
+    - "com.android.vending"

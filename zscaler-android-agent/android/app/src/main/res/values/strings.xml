@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Zscaler Agent</string>
+
+    <!-- Edit before building. -->
+    <string name="enrollment_base_url">https://enrollment.example.com:8443</string>
+
+    <!-- Demo only. In production, fetch via OIDC and never hard-code. -->
+    <string name="enrollment_bearer">dev-token-replace-me</string>
+
+    <string name="action_sign_in">Sign in &amp; enroll</string>
+    <string name="action_connect">Connect</string>
+    <string name="action_disconnect">Disconnect</string>
+    <string name="action_forget">Forget device</string>
+
+    <string name="status_idle">Not connected</string>
+    <string name="status_enrolling">Enrolling…</string>
+    <string name="status_connecting">Connecting to Zscaler…</string>
+    <string name="status_connected">Connected via %1$s</string>
+    <string name="status_error">Error: %1$s</string>
+
+    <string name="vpn_channel_name">Zscaler tunnel</string>
+    <string name="vpn_channel_desc">Status of the Zscaler IPSec tunnel.</string>
+    <string name="vpn_notification_title">Zscaler Agent</string>
+    <string name="vpn_notification_text">Tunnel active to %1$s</string>
+</resources>
